@@ -1,0 +1,752 @@
+{
+	"info": {
+		"_postman_id": "5879cd72-f1ea-4b57-a82b-97165262adac",
+		"name": "E-Hailing System (SEA)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "43988907",
+		"_collection_link": "https://ahmad-azeem-6277059.postman.co/workspace/Ahmad-Azeem's-Workspace~856dabc8-bb3d-411b-8121-0df60255f0a0/collection/43988907-5879cd72-f1ea-4b57-a82b-97165262adac?action=share&source=collection_link&creator=43988907"
+	},
+	"item": [
+		{
+			"name": "Admin",
+			"item": [
+				{
+					"name": "Show Drivers",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODUwMzBjYmQwZTliZmI3ZDY4NjQzNmIiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTEyNjc3ODAsImV4cCI6MTc1MTQ0MDU4MH0.kLXrnjoOs3ygqcuI72omc9hzuDfvBiB7SCOl-D6P4_E",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/admin/drivers",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"admin",
+								"drivers"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Show Info of  All Users (Beta)",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODUwMzBjYmQwZTliZmI3ZDY4NjQzNmIiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTEyNjM1NTAsImV4cCI6MTc1MTQzNjM1MH0.F7zuT2ZwjGCFRUtsTZc__X3HiZXLpwLn0ac8t6Vb6Xk",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/admin/users/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"admin",
+								"users",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete a user (Beta)",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODUwMzBjYmQwZTliZmI3ZDY4NjQzNmIiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTEyNjM1NTAsImV4cCI6MTc1MTQzNjM1MH0.F7zuT2ZwjGCFRUtsTZc__X3HiZXLpwLn0ac8t6Vb6Xk",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:3000/admin/users/6852620b57780a4404c63a41",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"admin",
+								"users",
+								"6852620b57780a4404c63a41"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete a driver",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODUwMzBjYmQwZTliZmI3ZDY4NjQzNmIiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTEyNjQ3NDEsImV4cCI6MTc1MTQzNzU0MX0.RbqtcME3khuieBVVm6K-gbNHewpxm2e5L2C9EpMa3rQ",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:3000/admin/drivers/684f9e49167c183f13f232f9",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"admin",
+								"drivers",
+								"684f9e49167c183f13f232f9"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Drivers",
+			"item": [
+				{
+					"name": "View passenger",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODUwMzBjYmQwZTliZmI3ZDY4NjQzNmIiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTA3NDg4MzIsImV4cCI6MTc1MDgzNTIzMn0.wd7E3T6s_vCMtLLBCe6_JtGbKEQ5CMjw97cVvYBol90",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/admin/users/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"admin",
+								"users",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Drivers Registration",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n\"driverName\": \"Joe\",\r\n\"email\": \"joe@gmail.com\",\r\n\"password\": \"joe123\",\r\n\"vehicleType\": \"MPV\",\r\n\"rating\": 5.0\r\n\r\n}\r\n\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/drivers/register",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"drivers",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Drivers login",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n\"driverName\": \"Joe\",\r\n\"email\": \"joe@gmail.com\",\r\n\"password\": \"joe123\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/drivers/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"drivers",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update  complete status",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODYyMmVlMDQ0M2M2NTIyMGNiNjgwZjkiLCJyb2xlIjoiZHJpdmVyIiwiaWF0IjoxNzUxMjkzMzI3LCJleHAiOjE3NTE0NjYxMjd9.sk3Cj7A61be4qrc7CSNEx-bmyFNfUvEFxr7OEo_I9HM",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"rideId\": \"6862b0ac47d361afbfcf7075\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/drivers/complete-ride",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"drivers",
+								"complete-ride"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Account",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "6812262ef568d21b5e9d6078",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:3000/drivers/me",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"drivers",
+								"me"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Accept Book",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODYyMmVlMDQ0M2M2NTIyMGNiNjgwZjkiLCJyb2xlIjoiZHJpdmVyIiwiaWF0IjoxNzUxMjkzMzI3LCJleHAiOjE3NTE0NjYxMjd9.sk3Cj7A61be4qrc7CSNEx-bmyFNfUvEFxr7OEo_I9HM",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \r\n    \"rideId\": \"6862b0ac47d361afbfcf7075\"\r\n    \r\n }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/drivers/acceptBook",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"drivers",
+								"acceptBook"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get available rides",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODYyMmVlMDQ0M2M2NTIyMGNiNjgwZjkiLCJyb2xlIjoiZHJpdmVyIiwiaWF0IjoxNzUxMjc0OTIyLCJleHAiOjE3NTE0NDc3MjJ9.c0OYai6Px509-XDa7RyW4P4lFa_vI-S-NJYVWThsgek",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/drivers/available-rides",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"drivers",
+								"available-rides"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Users",
+			"item": [
+				{
+					"name": "User Registration (v2)",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"userName\":\"Ravin\",\r\n        \"email\": \"ravin@gmail.com\",\r\n        \"password\": \"ravin123\",\r\n        \"phone_no\": \"0111111113\",\r\n        \"role\": \"customer\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/users/register",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"users",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "User Log In (v2)",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "conten",
+								"value": "",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "        {\r\n        \"userName\":\"Ravin\",\r\n        \"email\": \"ravin@gmail.com\",\r\n        \"password\": \"ravin123\"\r\n        }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/auth/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Give rating to driver",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODUwNDQxZmQwZTliZmI3ZDY4NjQzNmMiLCJyb2xlIjoiY3VzdG9tZXIiLCJ1c2VyTmFtZSI6IkZhaXJ1eiIsImlhdCI6MTc1MTI5MzIzMSwiZXhwIjoxNzUxNDY2MDMxfQ.J3QFw66hwW8wTees12TPV4FAZf6duvb1j0mdbfz-F8A",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"rideId\": \"68629d5a11ad6c13acf18282\",\r\n    \"rating\": 4.9 \r\n\r\n    /*Key changes:\r\n\r\nUses authenticated user from bearer token (no manual ID pasting)\r\n\r\nRates based on completed rides only\r\n\r\nPrevents duplicate ratings for the same ride\r\n\r\nCalculates new average rating for the driver\r\n\r\nReturns detailed error messages for debugging*/\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/users/rate-driver",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"users",
+								"rate-driver"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Book a ride (updated)",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODYyYjA1ZDQ3ZDM2MWFmYmZjZjcwNzQiLCJyb2xlIjoiY3VzdG9tZXIiLCJ1c2VyTmFtZSI6IlJhdmluIiwiaWF0IjoxNzUxMzAwMTE0LCJleHAiOjE3NTE0NzI5MTR9.bn0xBnHZOXYOD0nwhvCHhHaFO-Vi6GXlLT17HkH2b1g",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"userName\":\"Ravin\",\r\n  \"pickupLocation\": \"njir\",\r\n  \"destination\": \"babi\",\r\n  \"fare\": 40,\r\n  \"distance\": 25\r\n}\r\n\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/users/book",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"users",
+								"book"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "View Driver Info",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODVjZWRiZDk3OWM1YjQyZjFiZWEzOTQiLCJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NTEyNjUwMzgsImV4cCI6MTc1MTQzNzgzOH0.XRkE6C1-CgtjytbDeBzC8xV3MlDeMH6ZrCgKknbho9M",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:3000/users/drivers",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"users",
+								"drivers"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Sementara: debug give rating to driver",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODYyMmVlMDQ0M2M2NTIyMGNiNjgwZjkiLCJyb2xlIjoiZHJpdmVyIiwiaWF0IjoxNzUxMjg3Mjk3LCJleHAiOjE3NTE0NjAwOTd9.kQp9fOVjSlEoIPJ3VIHcxZ1_et9rY8epA19ACoKtZh4",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/debug/ride/686285e3c4e07eee982987c3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"debug",
+								"ride",
+								"686285e3c4e07eee982987c3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete account (user only)",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODYyYWIwZTQ3ZDM2MWFmYmZjZjcwNzEiLCJyb2xlIjoiY3VzdG9tZXIiLCJ1c2VyTmFtZSI6IkFkYW0iLCJpYXQiOjE3NTEyOTY3OTMsImV4cCI6MTc1MTQ2OTU5M30.l9RYF5-9bc0FnzYpqwJn_FmY2YlxQ-Y9U6K6hvVq-fM",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/users/delete-me",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"users",
+								"delete-me"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
